@@ -6,10 +6,15 @@
 @use './foundation/pxvw.scss';
 
 /* component */
-@use './component/annotation.scss';
+@use './component/sectionTitle.scss';
 
 /* ui */
 @use './ui/header.scss';
+@use './ui/footer.scss';
+
+/* page */
+@use './page/top.scss';
+@use './page/interview.scss';
 
 /* tailwind */
 @tailwind base;

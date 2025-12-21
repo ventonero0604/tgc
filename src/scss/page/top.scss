@@ -1,0 +1,400 @@
+@use '../foundation/breakPoint.scss' as *;
+
+.Logo {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  top: 50%;
+  left: 20rem;
+  transform: translateY(-50%);
+  img {
+    width: 20rem;
+  }
+  @include sp {
+    display: none;
+  }
+}
+
+.Info {
+  color: black;
+  display: grid;
+  place-items: center;
+  font-family: 'Oswald', 'Noto Sans JP', sans-serif;
+  position: fixed;
+  top: 50%;
+  right: 20rem;
+  transform: translateY(-54%);
+
+  .wrapper {
+    margin-left: -8rem;
+  }
+
+  .links {
+    display: grid;
+    gap: 2rem;
+    counter-reset: link-counter;
+    margin-bottom: 2rem;
+    width: max-content;
+    padding-left: 1rem;
+
+    li {
+      counter-increment: link-counter;
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 2.5rem;
+
+        &:before {
+          content: counter(link-counter, decimal-leading-zero);
+          font-size: 1.7rem;
+        }
+      }
+    }
+  }
+
+  .sns {
+    padding-left: 1rem;
+    border-top: 1px solid black;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    li {
+      counter-increment: link-counter;
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 2rem;
+
+        &:before {
+          content: '-';
+          font-size: 1.7rem;
+        }
+      }
+    }
+  }
+
+  .buttons {
+    display: grid;
+    gap: 1rem;
+    height: max-content;
+  }
+
+  .button {
+    width: 23.3rem;
+    height: 4.4rem;
+    display: grid;
+    place-items: center;
+    font-size: 1.8rem;
+    color: black;
+    border-radius: 100vh;
+    background: black;
+    color: white;
+    letter-spacing: 0.2rem;
+
+    &-white {
+      background: white;
+      color: black;
+      border: 1px solid black;
+    }
+  }
+
+  @include sp {
+    display: none;
+  }
+}
+
+.Top {
+  overflow: hidden;
+  width: 37.5rem;
+  background: #eceef1;
+
+  @include pc {
+    width: 37.5rem;
+    margin: 0 auto;
+    box-shadow: 0 0.6rem 2rem rgba(0, 0, 0, 0.16);
+  }
+
+  .Kv {
+    height: 71.2rem;
+    padding: 2rem 0;
+    position: relative;
+
+    .swiper {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+
+      .swiper-wrapper {
+        height: 100%;
+      }
+
+      .swiper-slide {
+        height: 100%;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+          display: block;
+        }
+      }
+    }
+
+    .logo {
+      width: 8.6rem;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+  }
+
+  .Title {
+    display: grid;
+    place-items: center;
+    padding: 5rem 0;
+
+    .text {
+      width: 24.3rem;
+    }
+  }
+
+  .Ambassador {
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+    padding-bottom: 4rem;
+
+    .title {
+      width: 28.2rem;
+      img {
+        width: 100%;
+      }
+    }
+
+    .text {
+      font-size: 1.4rem;
+      width: 22rem;
+      height: max-content;
+    }
+  }
+
+  .Movie {
+    height: 30rem;
+
+    video {
+      object-fit: cover;
+      object-position: center;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .Banner {
+    margin-top: 4.8rem;
+  }
+
+  .Concept {
+    padding: 5rem 0 10rem;
+    display: grid;
+    place-items: center;
+    gap: 3rem;
+
+    .title {
+      .logo {
+        width: 24.3rem;
+      }
+    }
+
+    .text {
+      width: 37.5rem;
+      img {
+        width: 100%;
+      }
+    }
+
+    .slider-wrapper {
+      overflow: hidden;
+      display: flex;
+      width: 100%;
+      gap: 2rem;
+    }
+
+    .slider {
+      display: flex;
+      gap: 2rem;
+      animation: marquee 20s linear infinite;
+      flex-shrink: 0;
+
+      li {
+        flex-shrink: 0;
+        width: 15.4rem;
+        height: 29.6rem;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+        }
+      }
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(calc(-100% - 2rem));
+      }
+    }
+  }
+
+  .Lineup {
+    font-family: 'Oswald', 'Noto Sans JP', sans-serif;
+    font-weight: 200;
+    color: #8e8e8e;
+    text-align: center;
+    display: grid;
+    gap: 5rem;
+
+    .title {
+      letter-spacing: 0.25rem;
+      font-weight: 200;
+      font-size: 5.9rem;
+    }
+
+    .list {
+      display: grid;
+      gap: 7rem;
+
+      li {
+        display: grid;
+        place-items: center;
+        gap: 1rem;
+
+        .image {
+          width: 23.2rem;
+          img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+          }
+        }
+
+        .texts {
+          display: grid;
+          gap: 1rem;
+        }
+
+        .name {
+          font-size: 3.8rem;
+          line-height: 1.1;
+          letter-spacing: 0.25rem;
+        }
+
+        .prices {
+          font-size: 1.6rem;
+        }
+
+        .buttons {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 1rem;
+          margin-top: 1rem;
+
+          .button {
+            width: 11rem;
+            height: 4rem;
+            display: grid;
+            place-items: center;
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: black;
+            border: 1px solid black;
+            border-radius: 100vh;
+          }
+        }
+      }
+    }
+  }
+
+  .Gallery {
+    padding: 10rem 0;
+    .list {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+
+      li {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+
+        &.active {
+          opacity: 1;
+        }
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .swiper {
+      width: 100%;
+      height: 60rem;
+
+      .swiper-wrapper {
+        height: 100%;
+      }
+
+      .swiper-slide {
+        height: 100%;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+          display: block;
+        }
+      }
+    }
+  }
+
+  .banner {
+    width: 100%;
+    img {
+      width: 100%;
+    }
+  }
+
+  .Contact {
+    margin-top: 10rem;
+    display: grid;
+    place-items: center;
+
+    .button {
+      width: 11rem;
+      height: 4rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid black;
+      border-radius: 100vh;
+    }
+  }
+}

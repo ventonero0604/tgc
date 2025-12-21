@@ -1,6 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   mode: 'jit',
+  prefix: 'tw-', // すべてのTailwindクラスに'tw-'プレフィックスを追加
+  important: false, // 必要に応じてtrueに変更可能
   content: [
     './src/**/*.{html,js}',
     './src/components/**/*.{html,js}',
@@ -9,7 +11,8 @@ module.exports = {
     './template-parts/**/*.php'
   ],
   corePlugins: {
-    container: false // Tailwindのcontainerクラスを無効化
+    container: false, // Tailwindのcontainerクラスを無効化
+    preflight: false // Tailwindのリセットスタイルを無効化
   },
   theme: {
     extend: {},

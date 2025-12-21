@@ -1,0 +1,62 @@
+.Footer {
+  color: #8e8e8e;
+  padding: 10rem 0 5rem;
+  display: grid;
+  place-items: center;
+
+  .wrapper {
+    display: grid;
+    gap: 2rem;
+  }
+
+  .links {
+    display: flex;
+    gap: 6rem;
+
+    .list {
+      display: grid;
+      gap: 1rem;
+      height: max-content;
+
+      li {
+        a {
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+
+  .logo {
+    img {
+      width: 10.6rem;
+    }
+  }
+
+  .projects {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+
+    .logo_1 {
+      width: 6.7rem;
+    }
+    .logo_2 {
+      width: 7rem;
+    }
+    .logo_3 {
+      width: 10.8rem;
+    }
+  }
+
+  .address {
+    font-size: 1.1rem;
+  }
+
+  .logo_4 {
+    width: 6rem;
+  }
+
+  small {
+    font-size: 1rem;
+  }
+}

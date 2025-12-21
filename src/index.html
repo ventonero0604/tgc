@@ -1,14 +1,386 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{title}}</title>
-    <link rel="stylesheet" href="./scss/style.scss">
-  </head>
-  <body>
-    {{> header}}
-    <script type="module" src="./js/main.js"></script>
-   </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="./scss/style.scss">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Oswald:wght@200..700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="Logo">
+    <img src="/img/title.svg" alt="TGC HIROSHIMA 2025">
+  </div>
+
+  <main class="Top">
+    <section class="Kv" id="sec1">
+      <h2>
+        <img src="/img/logo.svg" alt="THETA | THE STAGE" class="logo">
+      </h2>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="/img/gallery_3.png" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="/img/gallery_2.png" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="/img/gallery_1.png" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="Title">
+      <h1>
+        <img src="/img/title.svg" alt="TGC HIROSHIMA 2025" class="text">
+      </h1>
+    </section>
+
+    <section class="Ambassador">
+      <h3 class="title">
+        <img src="/img/ambassador.svg" alt="Ambassador 阿部 なつき">
+      </h3>
+      <p class="text">
+        1999年10月6日生まれ<br>
+        instagramフォロワー188万人超え<br>
+        人気インフルエンサー。<br>
+        ファッションモデル、<br>
+        グラビアモデル、<br>
+        タレントとしてマルチに活躍。
+      </p>
+    </section>
+
+    <section class="Movie">
+      <video src="img/movie.mp4" autoplay loop muted playsinline></video>
+    </section>
+
+    <section class="Banner">
+      <a href="./interview.html">
+        <img src="/img/banner_interview.png" alt="Special Interview 阿部 なつき">
+      </a>
+    </section>
+
+
+    <section class="Concept" id="sec2">
+      <h3 class="title">
+        <img src="/img/logo.svg" alt="THETA | THE STAGE" class="logo">
+      </h3>
+      <p class="text">
+        <img src="/img/concept.svg" alt="『それ』は語らずそこにあり、その場所、その時を余白する。技を見せるのではなく、 余白として残すこと―― それがTHETA θの美学です。">
+      </p>
+      <div class="slider-wrapper">
+        <ul class="slider">
+          <li>
+            <img src="/img/slider_1.png" alt="">
+          </li>
+          <li>
+            <img src="/img/slider_2.png" alt="">
+          </li>
+          <li>
+            <img src="/img/slider_3.png" alt="">
+          </li>
+        </ul>
+        <ul class="slider" aria-hidden="true">
+          <li>
+            <img src="/img/slider_1.png" alt="">
+          </li>
+          <li>
+            <img src="/img/slider_2.png" alt="">
+          </li>
+          <li>
+            <img src="/img/slider_3.png" alt="">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="Lineup" id="sec3">
+      <h3 class="SectionTitle">
+        LINEUP
+      </h3>
+      <ul class="list">
+        <li>
+          <figure class="image">
+            <img src="/img/suvin_tee.png" alt="">
+          </figure>
+          <div class="texts">
+            <p class="name">
+              SUVIN COTTON<br>
+              TEE/2P
+            </p>
+            <p class="price">
+              PRICE：￥34,000+tax
+            </p>
+          </div>
+          <div class="buttons">
+            <a href="https://theta-online.jp/products/suvin-cotton-tee" class="button">
+              READ MORE
+            </a>
+            <a href="https://thestage.co.jp/products/2psuvin/wh-bk" class="button">
+              ONLINE STORE
+            </a>
+          </div>
+        </li>
+        <li>
+          <figure class="image">
+            <img src="/img/boxy_tee_m.png" alt="">
+          </figure>
+          <div class="texts">
+            <p class="name">
+              BOXY TEE/M
+            </p>
+            <p class="price">
+              PRICE：￥19,000 +tax
+            </p>
+          </div>
+          <div class="buttons">
+            <a href="https://theta-online.jp/products/boxy-tee-m" class="button">
+              READ MORE
+            </a>
+            <a href="https://thestage.co.jp/products/boxy-m/wh" class="button">
+              ONLINE STORE
+            </a>
+          </div>
+        </li>
+        <li>
+          <figure class="image">
+            <img src="/img/boxy_tee_w.png" alt="">
+          </figure>
+          <div class="texts">
+            <p class="name">
+              BOXY TEE/W
+            </p>
+            <p class="price">
+              PRICE：￥19,000 +tax
+            </p>
+          </div>
+          <div class="buttons">
+            <a href="https://theta-online.jp/products/boxy-tee-w" class="button">
+              READ MORE
+            </a>
+            <a href="https://thestage.co.jp/products/boxy-w/wh" class="button">
+              ONLINE STORE
+            </a>
+          </div>
+        </li>
+        <li>
+          <figure class="image">
+            <img src="/img/zipup_hoodie.png" alt="">
+          </figure>
+          <div class="texts">
+            <p class="name">
+              ZIP-UP<br>
+              HOODIE
+            </p>
+            <p class="price">
+              PRICE：￥34,000+tax
+            </p>
+          </div>
+          <div class="buttons">
+            <a href="https://theta-online.jp/products/zip-up-hoodie" class="button">
+              READ MORE
+            </a>
+            <a href="https://thestage.co.jp/products/hoodie/iv" class="button">
+              ONLINE STORE
+            </a>
+          </div>
+        </li>
+        <li>
+          <figure class="image">
+            <img src="/img/jogger_pants.png" alt="">
+          </figure>
+          <div class="texts">
+            <p class="name">
+              JOGGER PANTS
+            </p>
+            <p class="price">
+              PRICE：￥29,000 +tax
+            </p>
+          </div>
+          <div class="buttons">
+            <a href="https://theta-online.jp/products/jogger-pants" class="button">
+              READ MORE
+            </a>
+            <a href="https://thestage.co.jp/products/jogger/iv" class="button">
+              ONLINE STORE
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="Gallery">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="/img/gallery_1.png" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="/img/gallery_2.png" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="/img/gallery_3.png" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <a href="#" class="banner">
+      <img src="/img/banner.png" alt="TGC HIROSHIMA 2025">
+    </a>
+
+    <section class="Contact" id="sec4">
+      <h3 class="SectionTitle">
+        CONTACT
+      </h3>
+      <a href="mailto:online@thestage.co.jp" class="button">
+        <img src="/img/ico_arrow.svg" alt="">
+      </a>
+    </section>
+
+
+    <footer class="Footer">
+      <div class="wrapper">
+        <div class="links">
+          <ul class="list">
+            <li>
+              <a href="#">Concept</a>
+            </li>
+            <li>
+              <a href="#">Product</a>
+            </li>
+            <li>
+              <a href="#">Event</a>
+            </li>
+            <li>
+              <a href="#">News</a>
+            </li>
+            <li>
+              <a href="#">Company</a>
+            </li>
+            <li>
+              <a href="#">Column</a>
+            </li>
+          </ul>
+          <ul class="list">
+            <li>
+              <a href="https://www.instagram.com/_theta_official/">Instagram</a>
+            </li>
+            <li>
+              <a href="#">facebook</a>
+            </li>
+            <li>
+              <a href="#">X</a>
+            </li>
+            <li>
+              <a href="#" class="tw-underline">Google Map</a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="/" class="logo">
+          <img src="/img/logo_footer.svg" alt="THETA | THE STAGE">
+        </a>
+
+        <ul class="projects">
+          <li>
+            <a href="#">
+              <img src="/img/logo_footer_1.svg" alt="THETA | THE STAGE" class="logo_1">
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="/img/logo_footer_2.svg" alt="THETA | THE STAGE" class="logo_2">
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="/img/logo_footer_3.svg" alt="THETA | THE STAGE" class="logo_3">
+            </a>
+          </li>
+        </ul>
+
+        <div class="address">
+          <p>
+            〒730-0037
+          </p>
+          <p>
+            広島市中区中町1−24クラース袋町公園2F
+          </p>
+          <a href="tel:082-245-4377" class="tw-underline">
+            TEL :082-245-4377
+          </a>
+          <p>
+            定休日：不定休
+          </p>
+        </div>
+
+        <img src="/img/logo_footer_4.svg" alt="" class="logo_4">
+
+        <small>
+          Copyright ©THETA All Rights Reserved.
+        </small>
+      </div>
+    </footer>
+  </main>
+
+  <div class="Info">
+    <div class="wrapper">
+      <ul class="links">
+        <li>
+          <a href="#sec1">
+            NATSUKI ABE
+          </a>
+        </li>
+        <li>
+          <a href="#sec2">
+            CONCEPT
+          </a>
+        </li>
+        <li>
+          <a href="#sec3">
+            LINE UP
+          </a>
+        </li>
+        <li>
+          <a href="#sec4">
+            CONTACT
+          </a>
+        </li>
+      </ul>
+      <div class="buttons">
+        <a href="./interview.html" class="button en">
+          SPECIAL INTERVIEW
+        </a>
+        <a href="https://thestage.co.jp/item.html/31" class="button en button-white">
+          ONLINE STORE
+        </a>
+      </div>
+      <ul class="sns">
+        <li>
+          <a href="https://www.instagram.com/_theta_official/">
+            INSTAGRAM
+          </a>
+        </li>
+        <li>
+          <a href="https://theta-online.jp/products/jogger-pants">
+            WEB-SITE
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+
 </html>
